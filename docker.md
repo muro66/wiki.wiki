@@ -6,6 +6,10 @@
 で、Windows10でBiOSにたどり着く方法は機種依存らしく手持ちの貸与PC(VAIO)だと、電源を切り、電源ボタンを押さずにassistボタンを押すとBIOSに辿りつけました。
 で、virtualizationをenableにしました。
 
+　Intel VT／AMD-Vは、対応したプロセッサであっても、UEFI／BIOSで無効化されていることもある。このような場合、UEFI／BIOSセットアップ画面を開き、該当する項目を「Enabled」にする必要がある。Intel VT／AMD-Vを有効化する方法は、UEFI／BIOSごとに異なるので、マニュアルなどを参照してほしい。
+
+![dd](https://image.itmedia.co.jp/ait/articles/1806/25/wi-win10enablehyperv01.png)
+
 もう一つ、以下リンクに従ってdata execution protectionを無効にする設定にあたるものと思われる「署名なしドライバ をインストールする方法」を実施。
 http://pasofami.game.coocan.jp/Win10_DrvIns.htm
 
