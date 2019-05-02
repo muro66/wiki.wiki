@@ -1,3 +1,5 @@
+色々調べた結果、手持ちのPCのCPU(Core i7 3770K)では仮想化（virtualization）が対応しておらず、無理だとわかった。
+
 
 ![docker_for_windows_error1](https://github.com/muro66/wiki/blob/master/images/docker_for_windows_error1.png?raw=true)
 
