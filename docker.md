@@ -10,6 +10,8 @@
 
 ![dd](https://image.itmedia.co.jp/ait/articles/1806/25/wi-win10enablehyperv01.png)
 
+この中でIntel VT-xは、最近のIntelプロセッサでは、ほぼすべてのプロセッサでサポートされています。一方、Intel VT-dはCore i5以上のシリーズに限られています。Core i5以上でも必ずサポートされているわけではなく、Core i7 3770Kのような、Kシリーズのプロセッサではサポートされていません。
+
 もう一つ、以下リンクに従ってdata execution protectionを無効にする設定にあたるものと思われる「署名なしドライバ をインストールする方法」を実施。
 http://pasofami.game.coocan.jp/Win10_DrvIns.htm
 
