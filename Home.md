@@ -5,6 +5,7 @@
 * [Github_memo](https://github.com/muro66/wiki/wiki/GitHub_memo)
 * [Growi_memo](https://github.com/muro66/wiki/wiki/Growi_memo)
 
-![owl_1.png](https://github.com/muro66/wiki/blob/master/images/owl_1.png)
+
+<img src="https://github.com/muro66/wiki/blob/master/images/Owlosh-Engineer.png?raw=true" width="200px">
 
 test
